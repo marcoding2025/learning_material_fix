@@ -1,0 +1,21 @@
+{
+  "name": "learning-material-translation-fixer",
+  "version": "1.0.0",
+  "description": "检测和修复英语学习材料中的翻译问题",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "ts-node check-translations.ts",
+    "fix": "ts-node fix-translations.ts"
+  },
+  "dependencies": {
+    "axios": "^1.6.2",
+    "dotenv": "^16.3.1",
+    "exceljs": "^4.4.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.10.0",
+    "ts-node": "^10.9.1",
+    "typescript": "^5.3.2"
+  }
+} 
